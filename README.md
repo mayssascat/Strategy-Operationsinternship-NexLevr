@@ -7,13 +7,13 @@ Everything produced in this conversation, grouped by the company or example it w
 | # | Deliverable | Format | Built for | Where it is |
 |---|---|---|---|---|
 | 1 | Market brief: D2C skincare | PDF (1 page) | Example market | `market_brief_dtc_skincare.pdf` |
-| 2 | OKRs Q1 2027 | Doc | Aura Skin (example brand) | https://claude.ai/artifact/2xr1hFpLi4GZ6BBD8PpMey |
+| 2 | OKRs Q1 2027 | Doc | Aura Skin (example brand) |  |
 | 3 | Decision log and action tracker | Excel workbook | Aura Skin (mock client meeting) | `client_meeting_decision_log_action_tracker.xlsx` |
-| 4 | Internship cohort plan | Doc | Nexlevr | https://claude.ai/artifact/Upqiq4LB6R8ckENVFaZErS |
-| 5 | Competitor analysis with SWOT | Doc | Nexlevr | https://claude.ai/artifact/8DQp6GrBWeXRnni7HUzVQH |
+| 4 | Internship cohort plan | Doc | Nexlevr |  |
+| 5 | Competitor analysis with SWOT | Doc | Nexlevr |  |
 | 6 | Leadership KPI spec | Excel workbook | Nexlevr | `nexlevr_leadership_kpi_spec.xlsx` |
-| 7 | Strategy memo: B2C product? | Doc | Nexlevr | https://claude.ai/artifact/GGBgTPZHehMNKo3TX3vhH1 |
-| 8 | Scaling playbook, 50 to 500 interns | Doc | Nexlevr | https://claude.ai/artifact/Cem12p4Rh3C24xb9qi12Wb |
+| 7 | Strategy memo: B2C product? | Doc | Nexlevr |  |
+| 8 | Scaling playbook, 50 to 500 interns | Doc | Nexlevr |  |
 
 Files are in the outputs folder; docs open in the browser and can be edited inline, commented on and shared.
 

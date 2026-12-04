@@ -10,7 +10,7 @@ Everything produced in this conversation, grouped by the company or example it w
 | 2 | OKRs Q1 2027 | Doc | Aura Skin (example brand) | OKRs Q1 2027 Aura Skin (D2C skincare).pdf |
 | 3 | Decision log and action tracker | Excel workbook | Aura Skin (mock client meeting) | `client_meeting_decision_log_action_tracker.xlsx` |
 | 4 | Internship cohort plan | Doc | Nexlevr |  |
-| 5 | Competitor analysis with SWOT | Doc | Nexlevr |  |
+| 5 | Competitor analysis with SWOT | Doc | Nexlevr |  Competitor Analysis Cybersecurity Education and Training (Nexlevr SWOT).pdf|
 | 6 | Leadership KPI spec | Excel workbook | Nexlevr | `nexlevr_leadership_kpi_spec.xlsx` |
 | 7 | Strategy memo: B2C product? | Doc | Nexlevr |  |
 | 8 | Scaling playbook, 50 to 500 interns | Doc | Nexlevr |  |

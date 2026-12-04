@@ -7,7 +7,7 @@ Everything produced in this conversation, grouped by the company or example it w
 | # | Deliverable | Format | Built for | Where it is |
 |---|---|---|---|---|
 | 1 | Market brief: D2C skincare | PDF (1 page) | Example market | `market_brief_dtc_skincare.pdf` |
-| 2 | OKRs Q1 2027 | Doc | Aura Skin (example brand) |  |
+| 2 | OKRs Q1 2027 | Doc | Aura Skin (example brand) | OKRs Q1 2027 Aura Skin (D2C skincare).pdf |
 | 3 | Decision log and action tracker | Excel workbook | Aura Skin (mock client meeting) | `client_meeting_decision_log_action_tracker.xlsx` |
 | 4 | Internship cohort plan | Doc | Nexlevr |  |
 | 5 | Competitor analysis with SWOT | Doc | Nexlevr |  |
